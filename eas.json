@@ -12,11 +12,17 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_BASE_URL": "http://172.31.48.214:8000/api"
+        "EXPO_PUBLIC_BASE_URL": "https://allerta-backend.wasmer.app/api"
       }
     },
     "preview": {
-      "distribution": "internal"
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_BASE_URL": "https://allerta-backend.wasmer.app/api"
+      }
     },
     "production": {
       "autoIncrement": true
