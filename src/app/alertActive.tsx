@@ -60,7 +60,7 @@ export default function AlertActive() {
     s === "on_my_way" ? ("On the way" as const) : ("Notified" as const);
 
   const onEnd = () => {
-    if (emergencyId === null || isPending) return;
+    if (emergencyId == null || isPending) return;
     end(emergencyId, {
       onSuccess: async () => {
         await stopTracking();
@@ -77,7 +77,7 @@ export default function AlertActive() {
   }, []);
 
   useEffect(() => {
-    if (emergencyId === null) return;
+    if (emergencyId == null) return;
     ensureBackgroundPermission().then((ok) => {
       if (ok) startTracking(emergencyId);
     });
@@ -163,7 +163,7 @@ export default function AlertActive() {
           className="bg-red-500"
           textClassName="text-white"
           onPress={onEnd}
-          disabled={isPending || emergencyId === null}
+          disabled={isPending || emergencyId == null}
         >
           {isPending ? (
             <View className="flex-row items-center gap-2">

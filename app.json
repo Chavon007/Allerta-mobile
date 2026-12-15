@@ -45,6 +45,7 @@
         {
           "android": {
             "useLegacyPackaging": true,
+            "enableMinifyInReleaseBuilds": false,
             "extraMavenRepos": [
               "$rootDir/../node_modules/@notifee/react-native/android/libs"
             ]
@@ -55,9 +56,10 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#1e5975",
+          "image": "./assets/images/allerta.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
         }
       ],
       [

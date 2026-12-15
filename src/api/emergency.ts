@@ -102,9 +102,8 @@ const getUserAllEmergency = async (
 };
 
 const getActiveEmergency = async (): Promise<MyEmergency | null> => {
-  const resposne = await apiClient.get("/emergency/mine");
-
-  return resposne.data;
+  const response = await apiClient.get("/emergency/active");
+  return response.data?.id ? response.data : null;
 };
 
 export const useGetActiveEmergency = () => {
