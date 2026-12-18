@@ -45,7 +45,7 @@ function LocationMap({ coords, address }: Props) {
           style={{ width: "100%", height: HEIGHT }}
           resizeMode="cover"
           onError={(e) => {
-            console.log("map error:", e.nativeEvent);
+            
             setFailed(true);
           }}
         />
