@@ -1,17 +1,18 @@
+
 import apiClient from "@/service/api";
 import { Platform } from "react-native";
 
 export const saveDeviceToken = async (token: string) => {
-  const response = await apiClient.post("/device-token", {
+  const response = await apiClient.post("/notifications/device-token", {
     token,
-    platform: "android",
+    platform: Platform.OS === "ios" ? "ios" : "android",
   });
 
   return response.data;
 };
 
 export const deleteDeviceToken = async (token: string) => {
-  const response = await apiClient.delete("/device-delete", {
+  const response = await apiClient.delete("/notifications/device-delete", {
     data: { token },
   });
 

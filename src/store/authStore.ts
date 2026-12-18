@@ -25,7 +25,7 @@ export const useAuthStore = create<AuthState>((set) => ({
     try {
       await SecureStore.setItemAsync("auth_token", token);
     } catch (e) {
-      console.log("Failed to save auth token:", e);
+      
     }
     set({ user, token, isLoggedIn: true });
   },

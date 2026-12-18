@@ -12,7 +12,8 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_BASE_URL": "https://allerta-backend.wasmer.app/api"
+        "EXPO_PUBLIC_BASE_URL": "your_backend_url",
+        "EXPO_PUBLIC_GEOAPIFY_KEY": "your_key"
       }
     },
     "preview": {
@@ -21,7 +22,8 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_BASE_URL": "https://allerta-backend.wasmer.app/api"
+         "EXPO_PUBLIC_BASE_URL": "your_backend_url",
+        "EXPO_PUBLIC_GEOAPIFY_KEY": "your_key"
       }
     },
     "production": {

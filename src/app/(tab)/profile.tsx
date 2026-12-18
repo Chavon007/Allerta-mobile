@@ -194,12 +194,12 @@ const Profile = () => {
   const router = useRouter();
 
   const handleLogout = async () => {
-    console.log("Logout pressed");
+    
 
     await logout();
     router.replace("/login");
 
-    console.log("Logout completed");
+    
   };
 
   const handleUpdates = (data: UpdateProfileDTO) => {
